@@ -1,0 +1,17 @@
+# Fundamentos de Segurança da Informação
+
+## Conceitos Essenciais
+- **Vulnerabilidade:** fraqueza em código, configuração, processo ou arquitetura que pode ser explorada.
+- **Ameaça:** qualquer agente ou evento capaz de explorar uma vulnerabilidade e causar dano.
+- **Risco:** combinação da **probabilidade** de uma ameaça explorar uma vulnerabilidade com o **impacto** que isso causa ao negócio ou sistema.
+
+## Tríade CIA
+- **Confidencialidade:** garantir que informações sejam acessadas apenas por pessoas ou sistemas autorizados.
+- **Integridade:** garantir que dados não sejam alterados ou corrompidos de forma indevida.
+- **Disponibilidade:** garantir que sistemas e dados estejam acessíveis quando necessários.
+
+## Boas Práticas Base
+- **Princípio do menor privilégio:** conceder apenas as permissões mínimas necessárias.
+- **Validação e parametrização:** nunca confiar em entrada do usuário; usar consultas parametrizadas (*prepared statements*) contra SQL Injection.
+- **Defesa em profundidade:** combinar controles (autenticação forte/MFA, firewall, segmentação de rede, logs e atualizações).
+- **Segurança no ciclo de desenvolvimento (DevSecOps):** revisar código e configurações antes de ir para produção.
